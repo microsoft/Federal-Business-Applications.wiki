@@ -1,4 +1,4 @@
-# This example is using Azure Blob Storage as an example.
+# This example is using Azure Blob Storage.
 
 ## Overview
 1) In Power Apps create a custom connector using Azure Rest API, in this case blob storage
