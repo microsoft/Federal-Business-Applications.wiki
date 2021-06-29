@@ -8,7 +8,7 @@
 ## Security
 * When doing this, careful thought should be put into security
 * Azure Blob Storage - creating a SAS token and setting the appropriate permissions for the use case. [Creating Blob SAS token](https://docs.microsoft.com/en-us/rest/api/storageservices/create-account-sas?redirectedfrom=MSDN)
-* Power Apps for custom connectors by default are limited to the creator but can have expanded. [Sharing Custom Connectors](https://docs.microsoft.com/en-us/connectors/custom-connectors/share)
+* Power Apps for custom connectors by default are limited to the creator but can be expanded. [Sharing Custom Connectors](https://docs.microsoft.com/en-us/connectors/custom-connectors/share)
 * Power Automate Flows can be given permissions as well, typically permissions should be set to match permissions set on the Power App. [Sharing Power Automate Flows](https://docs.microsoft.com/en-us/power-automate/create-team-flows#:~:text=%20Share%20a%20flow%20%201%20Prerequisites.%20You,access%20Power%20Automate%20services%2C%20you%20should...%20See%20More.)
 
 ## Creating a Custom Connector that connects to Azure Blob Storage
